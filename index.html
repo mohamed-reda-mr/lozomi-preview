@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لُزومي | Lozomi — كل اللي تحتاجه في مكان واحد</title>
+<meta name="description" content="لُزومي تطبيق توصيل مصري لكل حاجة: مطاعم، بقالة، صيدليات ومحلات. التطبيق لسه تحت التطوير وهينزل قريب على أندرويد.">
+<meta name="theme-color" content="#14161A">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="لُزومي | Lozomi">
+<meta property="og:description" content="كل اللي تحتاجه في مكان واحد. قريبًا على أندرويد.">
+<meta property="og:type" content="website">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطّى للمحتوى</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="لُزومي، الرئيسية">
+      <span class="mark" aria-hidden="true"><span class="mark-l">ل</span></span>
+      <span class="brand-word"><span class="bw-ar">لُزومي</span><span class="bw-en" dir="ltr">Lozomi</span></span>
+    </a>
+    <nav class="nav-links" aria-label="أقسام الموقع">
+      <a href="#how">إزاي بيشتغل</a>
+      <a href="#categories">الأقسام</a>
+      <a href="#why">ليه لُزومي</a>
+      <a href="#apps">التطبيقات</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="btn btn-red btn-sm nav-cta" href="download.html">حمّل التطبيق</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="افتح القايمة">
+      <span class="menu-bar"></span><span class="menu-bar"></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu-panel" id="menuPanel" hidden>
+  <nav class="menu-list" aria-label="قايمة الموبايل">
+    <a href="#how"><span dir="ltr">01</span>إزاي بيشتغل</a>
+    <a href="#categories"><span dir="ltr">02</span>الأقسام</a>
+    <a href="#why"><span dir="ltr">03</span>ليه لُزومي</a>
+    <a href="#apps"><span dir="ltr">04</span>التطبيقات</a>
+    <a href="#download"><span dir="ltr">05</span>التحميل</a>
+    <a href="#contact"><span dir="ltr">06</span>تواصل</a>
+  </nav>
+  <a class="btn btn-red menu-cta" href="download.html">حمّل التطبيق</a>
+</div>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="tex-grid" aria-hidden="true"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="status-pill" data-reveal><span class="dot" aria-hidden="true"></span>قريبًا على أندرويد · التطبيق تحت التطوير</p>
+
+      <h1 data-reveal style="--d:.06s">
+        كل اللي <span class="accent">نفسك</span> فيه،
+        <span class="h1-line">لحد باب بيتك.</span>
+      </h1>
+
+      <p class="lede" data-reveal style="--d:.12s">
+        أكل سخن، بقالة، دوا ومحلات، من أكتر من مكان في تطبيق واحد.
+        لُزومي بيتبني في مصر عشان الطلب يبقى أسهل وأسرع وأوفر.
+      </p>
+
+      <div class="cta-row" data-reveal style="--d:.18s">
+        <a class="btn btn-red" id="heroCta" href="download.html">شوف صفحة التحميل</a>
+        <a class="btn btn-glass" href="download.html">حمّل التطبيق</a>
+      </div>
+      <p class="hero-note" data-reveal style="--d:.22s">التطبيق لسه ماتنزلش. صفحة التحميل فيها كل التفاصيل.</p>
+    </div>
+
+    <div class="hero-visual" data-reveal style="--d:.14s">
+      <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+      <figure class="hero-photo">
+        <img src="img/hero.webp" width="900" height="1125" alt="برجر سخن جنب بطاطس مقرمشة على ترابيزة خشب" fetchpriority="high" decoding="async">
+      </figure>
+
+      <article class="glass float-card fc-a">
+        <p class="micro">اللي بنبنيه<span class="fc-note">شكل توضيحي</span></p>
+        <p class="fc-title">تتبّع الطلب لحظة بلحظة</p>
+        <ol class="fc-steps" aria-hidden="true">
+          <li class="on">اتأكد</li><li class="on">بيتحضّر</li><li>في الطريق</li>
+        </ol>
+      </article>
+
+      <article class="glass float-card fc-b">
+        <span class="fc-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-3.3 0-6 2.5-6 5.8 0 4.3 6 11.2 6 11.2s6-6.9 6-11.2C18 5.5 15.3 3 12 3Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.2" stroke="currentColor" stroke-width="1.6"/></svg>
+        </span>
+        <p class="fc-title">خريطة حية</p>
+        <p class="fc-sub">تشوف طلبك وهو جاي</p>
+        <p class="fc-note">شكل توضيحي</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOD BAND ================= -->
+<section class="band" aria-label="صور أكل">
+  <div class="band-track">
+    <figure class="band-item b1" data-reveal><img src="img/sandwich.webp" width="900" height="600" alt="ساندوتش لحمة وبصل أحمر وجبنة على عيش سمسم" loading="lazy" decoding="async"></figure>
+    <figure class="band-item b2" data-reveal style="--d:.06s"><img src="img/pizza.webp" width="900" height="600" alt="بيتزا طالعة من فرن حطب والنار وراها" loading="lazy" decoding="async"></figure>
+    <figure class="band-item b3" data-reveal style="--d:.12s"><img src="img/burger.webp" width="700" height="1050" alt="برجر بجبنة شيدر وطماطم وخس قريب" loading="lazy" decoding="async"></figure>
+    <figure class="band-item b4" data-reveal style="--d:.18s"><img src="img/dessert.webp" width="700" height="1090" alt="بقلاوة بيتصب عليها عسل" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<!-- ================= HOW ================= -->
+<section class="section" id="how">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>إزاي هيشتغل</p>
+      <h2 data-reveal style="--d:.06s">من الجوع للباب، في أربع خطوات.</h2>
+      <p class="lede" data-reveal style="--d:.12s">ده الشكل اللي بنبني عليه التطبيق. بسيط، من غير لف ودوران.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step" data-reveal>
+        <span class="step-num" dir="ltr">01</span>
+        <h3>اختار اللي نفسك فيه</h3>
+        <p>افتح التطبيق وتصفّح الأكل والبقالة والصيدليات والمحلات في مكان واحد.</p>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step-num" dir="ltr">02</span>
+        <h3>ضيفه للسلة</h3>
+        <p>اختار الأصناف، عدّل طلبك، واكتب ملاحظاتك زي ما تحب.</p>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step-num" dir="ltr">03</span>
+        <h3>أكّد وحدد عنوانك</h3>
+        <p>حط عنوانك على الخريطة وأكّد الطلب. المحل بيستلمه على طول.</p>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step-num" dir="ltr">04</span>
+        <h3>تابعه لحد ما يوصل</h3>
+        <p>إشعارات فورية وتتبّع على الخريطة، عشان تعرف طلبك فين.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section section-alt" id="categories">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>الأقسام</p>
+      <h2 data-reveal style="--d:.06s">مش أكل وبس. لُزومي لكل حاجة.</h2>
+      <p class="lede" data-reveal style="--d:.12s">أي حاجة محتاجها في يومك، من نفس التطبيق.</p>
+    </header>
+
+    <div class="cat-grid">
+      <article class="cat glass cat-photo" data-reveal>
+        <img src="img/sandwich.webp" width="900" height="600" alt="" loading="lazy" decoding="async">
+        <div class="cat-body"><p class="micro">01</p><h3>مطاعم</h3><p>وجبات سخنة من مطاعم مختلفة، من السندوتش للوجبة الكاملة.</p></div>
+      </article>
+
+      <article class="cat glass cat-photo" data-reveal style="--d:.06s">
+        <img src="img/grocery.webp" width="700" height="1052" alt="" loading="lazy" decoding="async">
+        <div class="cat-body"><p class="micro">02</p><h3>بقالة وخضار</h3><p>طلبات البيت من مكان واحد من غير ما تنزل.</p></div>
+      </article>
+
+      <article class="cat glass cat-plain" data-reveal style="--d:.12s">
+        <span class="cat-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="9.5" y="3" width="5" height="18" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M3 9.5h18" stroke="currentColor" stroke-width="1.6" opacity="0"/><rect x="3" y="9.5" width="18" height="5" rx="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+        </span>
+        <div class="cat-body"><p class="micro">03</p><h3>صيدليات</h3><p>الدوا واحتياجاتك الصحية لحد الباب.</p></div>
+      </article>
+
+      <article class="cat glass cat-plain" data-reveal style="--d:.18s">
+        <span class="cat-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 8h14l-1 12H6L5 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6.5A3 3 0 0 1 12 3.5a3 3 0 0 1 3 3V8" stroke="currentColor" stroke-width="1.6"/></svg>
+        </span>
+        <div class="cat-body"><p class="micro">04</p><h3>محلات ومتاجر</h3><p>احتياجات يومية من محلات قريبة منك.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="section" id="why">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>ليه لُزومي</p>
+      <h2 data-reveal style="--d:.06s">اللي بنبني عليه.</h2>
+      <p class="lede" data-reveal style="--d:.12s">دي أهدافنا للتطبيق. بنقولها صريحة، ومش بنوعد بحاجة قبل ما تتجرّب.</p>
+    </header>
+
+    <div class="grid why-grid">
+      <article class="card glass" data-reveal>
+        <span class="card-index" dir="ltr">01</span>
+        <h3>عروض كتيرة</h3>
+        <p>هدفنا إن في كل قسم عروض تفرق في الفاتورة، من غير شروط معقدة.</p>
+      </article>
+      <article class="card glass" data-reveal>
+        <span class="card-index" dir="ltr">02</span>
+        <h3>أسعار على قدّ الناس</h3>
+        <p>الأسعار واضحة قبل التأكيد. اللي بتشوفه هو اللي بتدفعه.</p>
+      </article>
+      <article class="card glass" data-reveal>
+        <span class="card-index" dir="ltr">03</span>
+        <h3>توصيل سريع</h3>
+        <p>بنبني النظام كله على السرعة: توزيع الطلبات والسواقين وتتبّعها لحظيًا.</p>
+      </article>
+      <article class="card glass" data-reveal>
+        <span class="card-index" dir="ltr">04</span>
+        <h3>لكل حاجة، مش للأكل بس</h3>
+        <p>مطاعم وبقالة وصيدليات ومحلات، في تطبيق واحد وحساب واحد.</p>
+      </article>
+      <article class="card glass" data-reveal>
+        <span class="card-index" dir="ltr">05</span>
+        <h3>تتبّع وإشعارات فورية</h3>
+        <p>تعرف حالة طلبك أول بأول، من غير ما تتصل تسأل.</p>
+      </article>
+      <article class="card glass" data-reveal>
+        <span class="card-index" dir="ltr">06</span>
+        <h3>مبني في مصر</h3>
+        <p>بالعربي المصري، لسوق مصر واحتياجات الناس فيها.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPS ================= -->
+<section class="section section-alt" id="apps">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>التطبيقات</p>
+      <h2 data-reveal style="--d:.06s">تلات تطبيقات، منظومة واحدة.</h2>
+      <p class="lede" data-reveal style="--d:.12s">الطلب بيمشي من العميل للمحل للسواق. كل طرف له تطبيقه.</p>
+    </header>
+
+    <div class="grid apps-grid">
+      <article class="app-card glass" data-reveal>
+        <div class="app-top"><span class="app-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="7" y="2.5" width="10" height="19" rx="2.6" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span><span class="chip-soon">تحت التطوير</span></div>
+        <h3>تطبيق العميل</h3>
+        <p>تتصفّح وتطلب وتتابع طلبك على الخريطة. ده التطبيق اللي هتحمّله.</p>
+      </article>
+
+      <article class="app-card glass" data-reveal style="--d:.06s">
+        <div class="app-top"><span class="app-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="6.5" cy="16.5" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="16.5" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 16.5 10 9h5l2.5 7.5M10 9 8.5 6H6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span><span class="chip-soon">تحت التطوير</span></div>
+        <h3>تطبيق السواق</h3>
+        <p>يستلم الطلبات القريبة منه، ويمشي بالخريطة، ويحدّث حالة التوصيل.</p>
+      </article>
+
+      <article class="app-card glass" data-reveal style="--d:.12s">
+        <div class="app-top"><span class="app-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 9.5 5.5 4h13L20 9.5M4 9.5h16M4 9.5V20h16V9.5M9.5 20v-5h5v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </span><span class="chip-soon">تحت التطوير</span></div>
+        <h3>تطبيق المطعم والمحل</h3>
+        <p>المحل يستلم الطلبات، يظبط المنيو والأسعار، ويحدّث حالة التحضير.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOWNLOAD TEASER ================= -->
+<section class="section" id="download">
+  <div class="wrap">
+    <div class="dl-card glass" data-reveal>
+      <div class="dl-glow" aria-hidden="true"></div>
+      <div class="dl-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>التحميل</p>
+        <h2>أول ما ينزل، هتلاقيه هنا.</h2>
+        <p class="lede">النسخة الأولى لأندرويد لسه بتتجهّز. صفحة التحميل جاهزة، والزرار هيشتغل أول ما يتاح الملف.</p>
+      </div>
+      <div class="dl-side">
+        <a class="btn btn-glass btn-wide" href="download.html" data-dl-btn><span data-dl-label>حمّل التطبيق · قريبًا</span></a>
+        <a class="link-line" href="download.html">اعرف التفاصيل</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card glass" data-reveal>
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="contact-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>تواصل</p>
+        <h2>عندك محل أو مطعم؟ أو سؤال؟</h2>
+        <p class="lede">ابعتلنا على الإيميل. لو عايز تنضم كمطعم أو محل، ابعت بياناتك على نفس الإيميل.</p>
+
+        <div class="mail-row">
+          <a class="mail-link" id="mailLink" data-mail data-mail-text hidden dir="ltr" href="#"></a>
+          <button class="copy-btn" id="copyEmail" type="button" aria-label="انسخ الإيميل">
+            <svg class="copy-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5.6" y="5.6" width="7.9" height="7.9" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M10.4 5.6V4.2A1.7 1.7 0 0 0 8.7 2.5H4.2A1.7 1.7 0 0 0 2.5 4.2v4.5a1.7 1.7 0 0 0 1.7 1.7h1.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            <span id="copyLabel" aria-live="polite">انسخ</span>
+          </button>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" action="#" method="post" novalidate>
+        <div class="field"><label for="cf-name">الاسم</label><input id="cf-name" name="name" type="text" autocomplete="name" placeholder="اسمك" required></div>
+        <div class="field"><label for="cf-email">إيميلك</label><input id="cf-email" name="email" type="email" dir="ltr" autocomplete="email" inputmode="email" placeholder="you@email.com" required></div>
+        <div class="field"><label for="cf-message">رسالتك</label><textarea id="cf-message" name="message" rows="4" placeholder="اكتب رسالتك" required></textarea></div>
+        <button class="btn btn-red btn-wide" type="submit">ابعت الرسالة</button>
+        <p class="form-note">مفيش سيرفر ورا الفورم. هيفتحلك تطبيق الإيميل والرسالة مكتوبة جاهزة.</p>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top" aria-label="لُزومي، لأعلى">
+        <span class="mark" aria-hidden="true"><span class="mark-l">ل</span></span>
+        <span class="brand-word"><span class="bw-ar">لُزومي</span><span class="bw-en" dir="ltr">Lozomi</span></span>
+      </a>
+      <p class="footer-line">كل اللي تحتاجه في مكان واحد.</p>
+    </div>
+    <nav class="footer-nav" aria-label="الفوتر">
+      <a href="#how">إزاي بيشتغل</a>
+      <a href="#categories">الأقسام</a>
+      <a href="#why">ليه لُزومي</a>
+      <a href="#apps">التطبيقات</a>
+      <a href="download.html">التحميل</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> لُزومي. التطبيق تحت التطوير.</p>
+    <p dir="ltr">lozomi.com</p>
+  </div>
+</footer>
+
+<script src="site-config.js"></script>
+<script src="script.js" defer></script>
+</body>
+</html>
