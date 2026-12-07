@@ -13,7 +13,18 @@
     if (!EMAIL) return;
     var sub = a.getAttribute('data-mail-subject');
     a.setAttribute('href', 'mailto:' + EMAIL + (sub ? '?subject=' + encodeURIComponent(sub) : ''));
-    if (a.hasAttribute('data-mail-text')) a.textContent = EMAIL;
+    if (a.hasAttribute('data-mail-text')) {
+      /* break the address at the @ on narrow phones instead of mid-word */
+      a.textContent = '';
+      var at = EMAIL.indexOf('@');
+      if (at > 0) {
+        a.appendChild(document.createTextNode(EMAIL.slice(0, at)));
+        a.appendChild(document.createElement('wbr'));
+        a.appendChild(document.createTextNode(EMAIL.slice(at)));
+      } else {
+        a.textContent = EMAIL;
+      }
+    }
     a.hidden = false;
   });
 
